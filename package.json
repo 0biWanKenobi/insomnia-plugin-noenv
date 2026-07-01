@@ -1,0 +1,16 @@
+{
+  "name": "insomnia-plugin-noenv",
+  "version": "0.0.1",
+  "main": "main.js",
+  "insomnia": {
+    "name": "noenv",
+    "displayName": "Env Test Plugin",
+    "description": "Test We can load env variables from the plugin",
+    "publisher": {
+      "name": "Obi Wan"
+    },
+    "unlisted": false
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
